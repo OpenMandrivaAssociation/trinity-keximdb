@@ -17,10 +17,10 @@
 
 Name:		trinity-%{tde_pkg}
 Version:	14.1.6
-Release:	1
+Release:	2
 Summary:	MS Access (MDB) driver for Kexi [Trinity]
 Group:		Applications/Multimedia
-URL:		http://www.trinitydesktop.org/
+URL:		https://www.trinitydesktop.org/
 
 License:	GPLv2+
 
